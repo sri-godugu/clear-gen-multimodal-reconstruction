@@ -37,7 +37,7 @@ DegradedImageEncoder         RadarBEVEncoder /
 
 ## Results
 
-### RADIATE Dataset (Radar Modal)
+### RADIATE Dataset 
 
 | Method | PSNR ↑ | SSIM ↑ | LPIPS ↓ | FID ↓ |
 |--------|--------|--------|---------|-------|
@@ -47,7 +47,7 @@ DegradedImageEncoder         RadarBEVEncoder /
 | UNIT | 25.61 | 0.791 | 0.187 | 71.3 |
 | **ClearGen (ours)** | **28.74** | **0.841** | **0.128** | **48.7** |
 
-### NuScenes Dataset (LiDAR Modal)
+### NuScenes Dataset 
 
 | Method | PSNR ↑ | SSIM ↑ | LPIPS ↓ | FID ↓ |
 |--------|--------|--------|---------|-------|
