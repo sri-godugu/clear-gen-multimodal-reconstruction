@@ -1,0 +1,36 @@
+# ClearGen — RADIATE dataset (radar modal)
+dataset:
+  name: radiate
+  root: /data/RADIATE
+  img_size: 256
+  split_ratio: 0.85
+  weather_mode: random           # random | fog | rain | snow | night | fog+rain
+  max_per_seq: 200
+
+model:
+  modal: radar
+  radar_in_ch: 1
+  img_in_ch: 3
+  embed_dim: 256
+  n_heads: 8
+
+training:
+  epochs: 60
+  batch_size: 8
+  lr_g: 2.0e-4
+  lr_d: 1.0e-4
+  beta1: 0.5
+  beta2: 0.999
+  lambda_l1: 10.0
+  lambda_perc: 5.0
+  lambda_adv: 1.0
+  lambda_ssim: 2.0
+  lambda_fm: 4.0
+  amp: true
+  save_every: 10
+  log_every: 50
+  num_workers: 4
+
+output:
+  out_dir: outputs/checkpoints/radiate
+  results_dir: results/radiate

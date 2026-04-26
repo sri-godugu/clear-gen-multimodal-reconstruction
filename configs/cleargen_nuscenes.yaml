@@ -1,0 +1,42 @@
+# ClearGen — NuScenes dataset (LiDAR modal)
+dataset:
+  name: nuscenes
+  root: /data/nuscenes
+  version: v1.0-trainval
+  img_size: 256
+  weather_mode: random
+  camera: CAM_FRONT
+
+model:
+  modal: lidar
+  lidar_in_ch: 3           # density + height + intensity
+  img_in_ch: 3
+  embed_dim: 256
+  n_heads: 8
+
+lidar_bev:
+  x_range: [-51.2, 51.2]
+  y_range: [-51.2, 51.2]
+  z_range: [-3.0, 5.0]
+  resolution: 0.4
+
+training:
+  epochs: 50
+  batch_size: 4
+  lr_g: 2.0e-4
+  lr_d: 1.0e-4
+  beta1: 0.5
+  beta2: 0.999
+  lambda_l1: 10.0
+  lambda_perc: 5.0
+  lambda_adv: 1.0
+  lambda_ssim: 2.0
+  lambda_fm: 4.0
+  amp: true
+  save_every: 10
+  log_every: 50
+  num_workers: 4
+
+output:
+  out_dir: outputs/checkpoints/nuscenes
+  results_dir: results/nuscenes

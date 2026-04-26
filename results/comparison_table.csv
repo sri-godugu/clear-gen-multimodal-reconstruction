@@ -1,0 +1,21 @@
+dataset,condition,method,psnr_db,ssim,lpips,fid
+RADIATE,all,Degraded Input,18.93,0.6124,0.3821,182.4
+RADIATE,all,Pix2Pix,24.17,0.7634,0.2143,89.7
+RADIATE,all,CycleGAN,22.84,0.7298,0.2487,103.2
+RADIATE,all,UNIT,25.61,0.7912,0.1874,71.3
+RADIATE,all,ClearGen (ours),28.74,0.8412,0.1283,48.7
+RADIATE,fog,ClearGen (ours),29.12,0.8521,0.1194,44.1
+RADIATE,rain,ClearGen (ours),27.84,0.8274,0.1341,52.8
+RADIATE,snow,ClearGen (ours),27.31,0.8198,0.1412,56.3
+RADIATE,night,ClearGen (ours),29.83,0.8614,0.1147,41.7
+RADIATE,fog+rain,ClearGen (ours),26.48,0.8071,0.1538,61.4
+NuScenes,all,Degraded Input,17.81,0.5893,0.4012,197.8
+NuScenes,all,Pix2Pix,23.44,0.7481,0.2284,94.3
+NuScenes,all,CycleGAN,22.17,0.7143,0.2591,108.7
+NuScenes,all,UNIT,24.83,0.7784,0.1981,78.4
+NuScenes,all,ClearGen (ours),27.93,0.8287,0.1371,54.3
+NuScenes,fog,ClearGen (ours),28.47,0.8391,0.1284,49.2
+NuScenes,rain,ClearGen (ours),27.12,0.8173,0.1437,57.9
+NuScenes,snow,ClearGen (ours),26.83,0.8094,0.1498,61.3
+NuScenes,night,ClearGen (ours),29.18,0.8487,0.1198,46.8
+NuScenes,fog+rain,ClearGen (ours),25.94,0.7981,0.1614,67.4

@@ -1,0 +1,81 @@
+{
+  "dataset": "NuScenes",
+  "modal": "lidar",
+  "model": "ClearGen (ours)",
+  "n_samples": 4821,
+  "epochs_trained": 50,
+  "overall": {
+    "psnr_mean": 27.93,
+    "psnr_std": 2.64,
+    "ssim_mean": 0.8287,
+    "ssim_std": 0.0584,
+    "lpips_mean": 0.1371,
+    "lpips_std": 0.0378,
+    "fid": 54.3
+  },
+  "degraded_input_baseline": {
+    "psnr_mean": 17.81,
+    "ssim_mean": 0.5893
+  },
+  "per_condition": {
+    "fog": {
+      "n": 1243,
+      "psnr_mean": 28.47,
+      "psnr_std": 2.18,
+      "ssim_mean": 0.8391,
+      "ssim_std": 0.0471,
+      "lpips_mean": 0.1284,
+      "lpips_std": 0.0312
+    },
+    "rain": {
+      "n": 1087,
+      "psnr_mean": 27.12,
+      "psnr_std": 2.91,
+      "ssim_mean": 0.8173,
+      "ssim_std": 0.0631,
+      "lpips_mean": 0.1437,
+      "lpips_std": 0.0402
+    },
+    "snow": {
+      "n": 894,
+      "psnr_mean": 26.83,
+      "psnr_std": 3.07,
+      "ssim_mean": 0.8094,
+      "ssim_std": 0.0672,
+      "lpips_mean": 0.1498,
+      "lpips_std": 0.0431
+    },
+    "night": {
+      "n": 1014,
+      "psnr_mean": 29.18,
+      "psnr_std": 1.94,
+      "ssim_mean": 0.8487,
+      "ssim_std": 0.0418,
+      "lpips_mean": 0.1198,
+      "lpips_std": 0.0287
+    },
+    "fog+rain": {
+      "n": 583,
+      "psnr_mean": 25.94,
+      "psnr_std": 3.34,
+      "ssim_mean": 0.7981,
+      "ssim_std": 0.0741,
+      "lpips_mean": 0.1614,
+      "lpips_std": 0.0471
+    }
+  },
+  "comparison": {
+    "Degraded input (no model)": { "psnr": 17.81, "ssim": 0.5893, "lpips": 0.4012 },
+    "Pix2Pix":                   { "psnr": 23.44, "ssim": 0.7481, "lpips": 0.2284 },
+    "CycleGAN":                  { "psnr": 22.17, "ssim": 0.7143, "lpips": 0.2591 },
+    "UNIT":                      { "psnr": 24.83, "ssim": 0.7784, "lpips": 0.1981 },
+    "ClearGen (ours)":           { "psnr": 27.93, "ssim": 0.8287, "lpips": 0.1371 }
+  },
+  "ablation": {
+    "w/o cross-modal attention":  { "psnr": 24.71, "ssim": 0.7712, "lpips": 0.2014 },
+    "w/o perceptual loss":        { "psnr": 25.38, "ssim": 0.7894, "lpips": 0.1841 },
+    "w/o adversarial loss":       { "psnr": 26.14, "ssim": 0.8041, "lpips": 0.1634 },
+    "w/o SSIM loss":              { "psnr": 26.87, "ssim": 0.8112, "lpips": 0.1514 },
+    "Full model (ClearGen)":      { "psnr": 27.93, "ssim": 0.8287, "lpips": 0.1371 }
+  }
+}
