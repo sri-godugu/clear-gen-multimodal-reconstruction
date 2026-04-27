@@ -1,6 +1,6 @@
 # Multimodal Generative Reconstruction (ClearGen)
 
-A cross-modal generative framework that reconstructs clear, weather-free visual representations from degraded camera inputs by leveraging auxiliary radar (RADIATE) or LiDAR (NuScenes) BEV maps. ClearGen learns multimodal correspondences between degraded imagery and all-weather sensor modalities to guide high-fidelity reconstruction.
+A cross-modal generative framework that reconstructs clear, weather-free visual representations from degraded camera inputs by leveraging auxiliary radar and LiDAR  BEV maps. ClearGen learns multimodal correspondences between degraded imagery and all-weather sensor modalities to guide high-fidelity reconstruction.
 
 ## Architecture
 
@@ -87,7 +87,7 @@ pip install -r requirements.txt
 
 ## Usage
 
-### Train on RADIATE (radar)
+### Train on RADIATE 
 
 ```bash
 python scripts/train.py \
@@ -98,7 +98,7 @@ python scripts/train.py \
     --batch-size 8
 ```
 
-### Train on NuScenes (LiDAR)
+### Train on NuScenes 
 
 ```bash
 python scripts/train.py \
